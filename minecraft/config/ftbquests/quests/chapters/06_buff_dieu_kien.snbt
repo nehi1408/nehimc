@@ -1,0 +1,102 @@
+{
+	id: "2000000000000006"
+	group: "1000000000000001"
+	order_index: 5
+	filename: "06_buff_dieu_kien"
+	title: "6. Thành Tựu & Buff Điều Kiện"
+	icon: "minecraft:golden_carrot"
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3500000000000001"
+			title: "Cà Rốt Vàng Thượng Hạng"
+			description: [
+				"Thu thập 16 Cà rốt vàng để mở khóa nội tại ẩm thực!"
+				"Hiệu ứng vĩnh viễn: Mỗi khi ăn Cà rốt vàng sẽ nhận 5 giây No Nê (Saturation I)."
+			]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{
+				id: "4500000000000001"
+				type: "item"
+				item: "minecraft:golden_carrot"
+				count: 16L
+			}]
+			rewards: [
+				{
+					id: "5500000000000001"
+					type: "command"
+					title: "Mở khóa: Ăn Cà rốt vàng +5s Saturation"
+					command: "/tag @p add cbuff_golden_carrot"
+					elevate_perms: true
+				}
+				{
+					id: "5500000000000002"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "3500000000000002"
+			title: "Thợ Mỏ Đêm"
+			description: [
+				"Thu thập 4 Táo vàng để mở khóa nội tại thám hiểm!"
+				"Hiệu ứng vĩnh viễn: Mỗi khi ăn Táo vàng sẽ nhận 10 giây Nhìn Đêm & Haste I."
+			]
+			x: 2.5d
+			y: 0.0d
+			tasks: [{
+				id: "4500000000000002"
+				type: "item"
+				item: "minecraft:golden_apple"
+				count: 4L
+			}]
+			rewards: [
+				{
+					id: "5500000000000003"
+					type: "command"
+					title: "Mở khóa: Ăn Táo vàng +10s Night Vision & Haste"
+					command: "/tag @p add cbuff_golden_apple"
+					elevate_perms: true
+				}
+				{
+					id: "5500000000000004"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "3500000000000003"
+			title: "Bữa Ăn Thịnh Soạn"
+			description: [
+				"Thu thập 32 Thịt bò nướng để mở khóa nội tại chiến binh!"
+				"Hiệu ứng vĩnh viễn: Mỗi khi ăn Thịt bò nướng sẽ nhận 10 giây Strength I."
+			]
+			x: 5.0d
+			y: 0.0d
+			tasks: [{
+				id: "4500000000000003"
+				type: "item"
+				item: "minecraft:cooked_beef"
+				count: 32L
+			}]
+			rewards: [
+				{
+					id: "5500000000000005"
+					type: "command"
+					title: "Mở khóa: Ăn Thịt bò nướng +10s Strength I"
+					command: "/tag @p add cbuff_steak"
+					elevate_perms: true
+				}
+				{
+					id: "5500000000000006"
+					type: "xp"
+					xp: 350
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,109 @@
+{
+	id: "2000000000000005"
+	group: "1000000000000001"
+	order_index: 4
+	filename: "05_boss_cataclysm"
+	title: "5. Boss & Vũ Khí Mạnh"
+	icon: "cataclysm:the_incinerator"
+	default_quest_shape: "hexagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3400000000000001"
+			title: "Cường Hóa Apotheosis"
+			description: [
+				"Chế tạo bàn Reforging Table để thêm dòng phụ mạnh cho vũ khí và giáp."
+			]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{
+				id: "4400000000000001"
+				type: "item"
+				item: "apotheosis:simple_reforging_table"
+			}]
+			rewards: [
+				{
+					id: "5400000000000001"
+					type: "item"
+					item: "minecraft:experience_bottle"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3400000000000002"
+			title: "Chuẩn Bị Chiến Đấu"
+			description: [
+				"Thu thập 8 Kim Cương để nhận buff tăng sức mạnh trước khi săn boss."
+			]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["3400000000000001"]
+			tasks: [{
+				id: "4400000000000002"
+				type: "item"
+				item: "minecraft:diamond"
+				count: 8L
+			}]
+			rewards: [
+				{
+					id: "5400000000000002"
+					type: "command"
+					title: "Buff Strength I (vĩnh viễn)"
+					command: "/tag @p add buff_strength_0"
+					elevate_perms: true
+				}
+				{
+					id: "5400000000000003"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3400000000000003"
+			title: "Chinh Phục Ignis"
+			description: [
+				"Đánh bại Boss Ignis của L_Ender's Cataclysm và thu thập Ignitium Ingot!"
+				"Phần thưởng: Vũ khí tối thượng + Buff Strength II & Resistance II!"
+			]
+			x: 4.5d
+			y: 0.0d
+			size: 1.5d
+			dependencies: ["3400000000000002"]
+			tasks: [{
+				id: "4400000000000003"
+				type: "item"
+				item: "cataclysm:ignitium_ingot"
+				count: 2L
+			}]
+			rewards: [
+				{
+					id: "5400000000000004"
+					type: "item"
+					item: "cataclysm:the_incinerator"
+				}
+				{
+					id: "5400000000000005"
+					type: "command"
+					title: "Buff Strength II (vĩnh viễn)"
+					command: "/tag @p add buff_strength_1"
+					elevate_perms: true
+				}
+				{
+					id: "5400000000000006"
+					type: "command"
+					title: "Buff Resistance II (vĩnh viễn)"
+					command: "/tag @p add buff_resistance_1"
+					elevate_perms: true
+				}
+				{
+					id: "5400000000000007"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+}

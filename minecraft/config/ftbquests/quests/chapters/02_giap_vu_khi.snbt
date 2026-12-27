@@ -1,0 +1,206 @@
+{
+	id: "2000000000000002"
+	group: "1000000000000001"
+	order_index: 1
+	filename: "02_giap_vu_khi"
+	title: "2. Chế Tạo Giáp & Vũ Khí"
+	icon: "minecraft:diamond_chestplate"
+	default_quest_shape: "square"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3100000000000001"
+			title: "Trang Bị Sắt"
+			description: [
+				"Chế tạo bộ giáp sắt hoặc vũ khí sắt để bắt đầu."
+				"Phần thưởng: Sách Enchant & Kinh nghiệm!"
+			]
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "4100000000000001"
+					type: "item"
+					item: "minecraft:iron_chestplate"
+				}
+				{
+					id: "4100000000000002"
+					type: "item"
+					item: "minecraft:iron_sword"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000001"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:unbreaking", lvl: 2s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000002"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "3100000000000002"
+			title: "Kiếm & Cung Kim Cương"
+			description: [
+				"Nâng cấp vũ khí lên Kim Cương và chuẩn bị cung tên."
+			]
+			x: 2.5d
+			y: -1.0d
+			dependencies: ["3100000000000001"]
+			tasks: [
+				{
+					id: "4100000000000003"
+					type: "item"
+					item: "minecraft:diamond_sword"
+				}
+				{
+					id: "4100000000000004"
+					type: "item"
+					item: "minecraft:bow"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000003"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:sharpness", lvl: 4s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000004"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:power", lvl: 4s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000005"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "3100000000000003"
+			title: "Bộ Giáp Kim Cương"
+			description: [
+				"Chế tạo đủ bộ giáp Kim Cương để chịu đòn trước boss."
+			]
+			x: 2.5d
+			y: 1.0d
+			dependencies: ["3100000000000001"]
+			tasks: [
+				{
+					id: "4100000000000005"
+					type: "item"
+					item: "minecraft:diamond_helmet"
+				}
+				{
+					id: "4100000000000006"
+					type: "item"
+					item: "minecraft:diamond_chestplate"
+				}
+				{
+					id: "4100000000000007"
+					type: "item"
+					item: "minecraft:diamond_leggings"
+				}
+				{
+					id: "4100000000000008"
+					type: "item"
+					item: "minecraft:diamond_boots"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000006"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:protection", lvl: 4s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000007"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "3100000000000004"
+			title: "Đỉnh Cao Netherite"
+			description: [
+				"Nâng cấp kiếm và giáp ngực lên Netherite."
+				"Phần thưởng: Sách Mending + Unbreaking III + lượng lớn XP!"
+			]
+			x: 5.0d
+			y: 0.0d
+			size: 1.25d
+			dependencies: ["3100000000000002", "3100000000000003"]
+			tasks: [
+				{
+					id: "4100000000000009"
+					type: "item"
+					item: "minecraft:netherite_sword"
+				}
+				{
+					id: "4100000000000010"
+					type: "item"
+					item: "minecraft:netherite_chestplate"
+				}
+			]
+			rewards: [
+				{
+					id: "5100000000000008"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:mending", lvl: 1s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000009"
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_book"
+						Count: 1b
+						tag: {
+							StoredEnchantments: [{ id: "minecraft:unbreaking", lvl: 3s }]
+						}
+					}
+				}
+				{
+					id: "5100000000000010"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+	]
+}

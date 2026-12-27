@@ -1,0 +1,13 @@
+name = "New Aventure"
+author = "Nehi"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a69918e69b7968e10063fd1f87fbe628ecb2f2abb1c17c22eb958caf20856af2"
+
+[versions]
+minecraft = "1.20.1"
+neoforge = "47.1.106"

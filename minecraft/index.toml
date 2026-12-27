@@ -1,0 +1,334 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "6d4db0ec33b00397a9a6d65220d94ae28abbf2b7801291a23b5702c6279a9f99"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/01_khoi_dau.snbt"
+hash = "2069e88b6e6859e37faa35f39d4d1a4135ca3680067afe0931487cdae8fd2fb4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/02_giap_vu_khi.snbt"
+hash = "0df272f2609d4fd241cb735dd961e86ef59c7b5f425afa1ee3fdd256216adce0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/03_ha_boss.snbt"
+hash = "fee360ef77562900956ea00f99032895464d6fc11d54038e3fe9df31449b2e02"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/04_xay_dung.snbt"
+hash = "69a6e8efdba8114338dd3277439a71777b467d5bcb7c7ee7ef72abd50756ed75"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/05_boss_cataclysm.snbt"
+hash = "24cdf1bd2a9c7f3b2fa0f0612b08fb02bdcd934c24c0925c57dfc8a98704c02a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/06_buff_dieu_kien.snbt"
+hash = "2746c68cf05f4926e18df99af747d3518259bf08c984d8f5e44545bf23dfb694"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "1248582555fa345c59bdc1b537a040cfea4202d866fbb120fe1db94c32c9710b"
+
+[[files]]
+file = "kubejs/server_scripts/boss_distance_scaling.js"
+hash = "54666a6cf73079f39a498f7e6b0d1f837909dbf96402c57903827bf7a8d31a4c"
+
+[[files]]
+file = "kubejs/server_scripts/conditional_buffs.js"
+hash = "c51cca30c3b75bcf91d08b7b8208b3cf5e4446b60bae1f9a2a3408340464d7d7"
+
+[[files]]
+file = "kubejs/server_scripts/persistent_buffs.js"
+hash = "c761549b36d16eb00454e5739bcea27fafdc6f155addbd7282d919ff7f409312"
+
+[[files]]
+file = "mods/.index/apothic-attributes.pw.toml"
+hash = "e20aab992523e7c1fd7b33532cc22d49e5edc3595402c3820cf983563147d17a"
+metafile = true
+
+[[files]]
+file = "mods/.index/configured.pw.toml"
+hash = "4bc424229f55fbf8a5b88a8a0b9b00a774b6c46eb28a6dec90593f472fa754d4"
+metafile = true
+
+[[files]]
+file = "mods/.index/ftb-library-forge.pw.toml"
+hash = "50ca347bdba4b8db05cb0d4b06fde2cf62215a134048377ff653c520df6594d9"
+metafile = true
+
+[[files]]
+file = "mods/.index/ftb-quests-forge.pw.toml"
+hash = "50350c13419581f4db6a4514ada28a937a598f2983649e3b713d1030cf748452"
+metafile = true
+
+[[files]]
+file = "mods/.index/ftb-teams-forge.pw.toml"
+hash = "ec7d1ee60242799e60b5fd46614b1acabbd6dbfe1076a3c1b0698687473bd039"
+metafile = true
+
+[[files]]
+file = "mods/.index/ftb-ultimine-forge.pw.toml"
+hash = "9f1edbaec6b50e3d1b62cdffe0a9d3ce136868d8f325a812f960956c78797651"
+metafile = true
+
+[[files]]
+file = "mods/.index/kubejs.pw.toml"
+hash = "74800779b9c6f83fd8e7876c2a5d405915b6ebbccec2babbb9c149de065daf3c"
+metafile = true
+
+[[files]]
+file = "mods/.index/platform.pw.toml"
+hash = "c48f926b12de258d3da09bde42767382175053ed0a5909a1bfddf51eaddb1f0f"
+metafile = true
+
+[[files]]
+file = "mods/.index/rhino.pw.toml"
+hash = "813cb2c0845b79dab060a663cd57b430c5242f8613e077caa438ebcba699bfd9"
+metafile = true
+
+[[files]]
+file = "mods/.index/rubidium-extra.pw.toml"
+hash = "84c4329a8bd18d9e684f55e9765b298547c04dc349a8bff2e4a5581fef41ec5c"
+metafile = true
+
+[[files]]
+file = "mods/.index/supermartijn642s-core-lib.pw.toml"
+hash = "99ab31936e8d8de9a7f18b2c67e2f25ad42ed99357174e36d282ccd05a17820a"
+metafile = true
+
+[[files]]
+file = "mods/.index/trials-chambers-backport.pw.toml"
+hash = "5ab6ddef880ef94440f9c3ad11eedac37f99fc4df6a81a02ed0d0319b80de447"
+metafile = true
+
+[[files]]
+file = "mods/.index/vanillabackport.pw.toml"
+hash = "63786f840016a9a0c01b73647c51d095eef1dd88edbbe19c55b201c75d2de22d"
+metafile = true
+
+[[files]]
+file = "mods/AI-Improvements-1.20-0.5.2.jar"
+hash = "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a"
+
+[[files]]
+file = "mods/Apotheosis-1.20.1-7.4.8.jar"
+hash = "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+
+[[files]]
+file = "mods/ApothicAttributes-1.20.1-1.3.7.jar"
+hash = "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+
+[[files]]
+file = "mods/BadOptimizations-3.0.1-1.20.1.jar"
+hash = "7df548380c3ee25108bb18b0d52354387ab1ec95808b85b3b478ed1c6d3279df"
+
+[[files]]
+file = "mods/Clumps-forge-1.20.1-12.0.0.4.jar"
+hash = "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+
+[[files]]
+file = "mods/FramedBlocks-9.4.3.jar"
+hash = "58f4a8d8fb759a9db8754d83461df1b7b2e94426888259286d3acc316e6c6589"
+
+[[files]]
+file = "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.jar"
+hash = "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1"
+
+[[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.4.jar"
+hash = "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3"
+
+[[files]]
+file = "mods/L_Enders_Cataclysm-3.31.jar"
+hash = "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362"
+
+[[files]]
+file = "mods/Patchouli-1.20.1-85-FORGE.jar"
+hash = "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+
+[[files]]
+file = "mods/Placebo-1.20.1-8.6.3.jar"
+hash = "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+
+[[files]]
+file = "mods/Platform-forge-1.20.1-1.4.2.jar"
+hash = "90a8dbe620614f4be677e43071cfaf01bbad382ad3354088d6caaf182fca7166"
+
+[[files]]
+file = "mods/Trials-Final.jar"
+hash = "b4c541d37d34f5171ae98fb1438c3b5e882f73681fbd6649b35220555702e05a"
+
+[[files]]
+file = "mods/VanillaBackport-forge-1.20.1-1.2.2.jar"
+hash = "d009a371a86a2d0cd48a64739035213ab24e35ad67e0fa0b7b46550b930bffb5"
+
+[[files]]
+file = "mods/appliedenergistics2-forge-15.4.12.jar"
+hash = "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d"
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.jar"
+hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+
+[[files]]
+file = "mods/artifacts-forge-9.5.20.jar"
+hash = "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4"
+
+[[files]]
+file = "mods/balm-forge-1.20.1-7.3.44.jar"
+hash = "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810"
+
+[[files]]
+file = "mods/cloth-config-11.1.165-forge.jar"
+hash = "fa3ffb5129951f8ad5066fe3f2a9003b491e2f82c5aae2094045f4b65421c4fc"
+
+[[files]]
+file = "mods/configured-forge-1.20.1-2.2.3.jar"
+hash = "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f"
+
+[[files]]
+file = "mods/connectedglass-1.1.15-forge-mc1.20.1.jar"
+hash = "99222f0a21cb4f11992f0cdbd0f75467546f6cce784698358d85f1077d039175"
+
+[[files]]
+file = "mods/corpse-forge-1.20.1-1.0.23.jar"
+hash = "9f639204588512abe767bb5c2ff97d41f50352af916de939ac8029c95d57ae7b"
+
+[[files]]
+file = "mods/create-1.20.1-6.0.8.jar"
+hash = "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+
+[[files]]
+file = "mods/createaddition-1.20.1-1.3.3.jar"
+hash = "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+
+[[files]]
+file = "mods/curios-forge-5.14.1+1.20.1.jar"
+hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+
+[[files]]
+file = "mods/decorative_blocks-forge-1.20.1-4.1.3.jar"
+hash = "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87"
+
+[[files]]
+file = "mods/e4mc-forge-6.2.3.jar"
+hash = "3313a4087661a2678dcf0c26f45bb5a44aed45ad7a36b86878f60bbe1defa6b3"
+
+[[files]]
+file = "mods/embeddium-0.3.31+mc1.20.1.jar"
+hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+
+[[files]]
+file = "mods/entityculling-forge-1.12.3-mc1.20.1.jar"
+hash = "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
+file = "mods/ftb-library-forge-2001.2.13.jar"
+hash = "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7"
+
+[[files]]
+file = "mods/ftb-quests-forge-2001.4.22.jar"
+hash = "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68"
+
+[[files]]
+file = "mods/ftb-teams-forge-2001.3.2.jar"
+hash = "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07"
+
+[[files]]
+file = "mods/ftb-ultimine-forge-2001.1.8.jar"
+hash = "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730"
+
+[[files]]
+file = "mods/fusion-1.3.20-forge-mc1.20.1.jar"
+hash = "1b43db9db6598b9bb88aa67e7fdfac182f4da3ffacc18b3c9d6cf9185c1c334b"
+
+[[files]]
+file = "mods/immersive_aircraft-1.5.0+1.20.1-forge.jar"
+hash = "7e00754f893d910f301134e0cada37dde0be36c8df15ebf98a5b6512fa664077"
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.75.0.244.jar"
+hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
+
+[[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.jar"
+hash = "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb"
+
+[[files]]
+file = "mods/lionfishapi-3.0.jar"
+hash = "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871"
+
+[[files]]
+file = "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar"
+hash = "95c5aae4e82758d5c0ca2ba61c4cf72e9240e53f68befe8104c68fa9f9b19eed"
+
+[[files]]
+file = "mods/mcw-doors-1.1.5-mc1.20.1forge.jar"
+hash = "e975bdd5ed1d680e37fb2a6cda4f4eb5c42a837fa24b0cddabe7688df42c10af"
+
+[[files]]
+file = "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar"
+hash = "7674d829d5a38d91ca68061e087fded92e976e3e461edcf75117e37a257e8f10"
+
+[[files]]
+file = "mods/mcw-roofs-2.3.2-mc1.20.1forge.jar"
+hash = "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f"
+
+[[files]]
+file = "mods/memoryleakfix-forge-1.17+-1.1.5.jar"
+hash = "925c3db4e1d085a43c4d2beaa4eec18367c22abc90c2ce8594b8a129fd3f28dd"
+
+[[files]]
+file = "mods/modernfix-forge-5.29.2+mc1.20.1.jar"
+hash = "78e05838e2949fdcf191ec79f62730e76cd5a1ad894f9169b5880272a15fdf25"
+
+[[files]]
+file = "mods/noisium-forge-2.3.0+mc1.20-1.20.1.jar"
+hash = "b0b020250c81e8cce7776c3dc8f7085f269e2007570d5fbd492c4497ad60685c"
+
+[[files]]
+file = "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar"
+hash = "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0"
+
+[[files]]
+file = "mods/rhino-forge-2001.2.3-build.10.jar"
+hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
+
+[[files]]
+file = "mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar"
+hash = "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da"
+
+[[files]]
+file = "mods/saturn-mc1.20.1-0.1.3.jar"
+hash = "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8"
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar"
+hash = "54f50cc6ed0e31a59a4e7f1f95b0037a2be25594a4cd85bbec39c2e3564a3afc"
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.52.2559.jar"
+hash = "a14d0ec23f6084e75c4387c1486d056cae0a9a7a2ec3a168e71bb23e4d01b09e"
+
+[[files]]
+file = "mods/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar"
+hash = "701f3176ba6f3daeae889b448c036291feb7674a33da34a84bc7e1c002215586"
+
+[[files]]
+file = "mods/textrues_embeddium_options-0.1.5+mc1.20.1.jar"
+hash = "37331ace374d27ee8e592b7292b624a14035a80993b76a412521770468abc3d2"
+
+[[files]]
+file = "mods/waystones-forge-1.20.1-14.1.21.jar"
+hash = "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80"
+
+[[files]]
+file = "mods/xaerominimap-forge-1.20.1-26.6.0.jar"
+hash = "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd"

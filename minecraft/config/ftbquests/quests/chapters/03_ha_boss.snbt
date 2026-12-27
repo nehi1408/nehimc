@@ -1,0 +1,178 @@
+{
+	id: "2000000000000003"
+	group: "1000000000000001"
+	order_index: 2
+	filename: "03_ha_boss"
+	title: "3. Săn Boss & Buff"
+	icon: "minecraft:wither_skeleton_skull"
+	default_quest_shape: "hexagon"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3200000000000001"
+			title: "Cấp 1: Hạ Wither"
+			description: [
+				"Triệu hồi và hạ gục Wither (lưu ý: càng xa 0,0 boss càng mạnh!)."
+				"Phần thưởng: Buff Speed I + Haste I (vĩnh viễn)."
+			]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{
+				id: "4200000000000001"
+				type: "kill"
+				entity: "minecraft:wither"
+				value: 1L
+			}]
+			rewards: [
+				{
+					id: "5200000000000001"
+					type: "command"
+					title: "Buff Speed I (vĩnh viễn)"
+					command: "/tag @p add buff_speed_0"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000002"
+					type: "command"
+					title: "Buff Haste I (vĩnh viễn)"
+					command: "/tag @p add buff_haste_0"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000003"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "3200000000000002"
+			title: "Cấp 2: Hạ Ender Dragon"
+			description: [
+				"Hạ gục Rồng End để nhận buff cấp cao hơn."
+				"Phần thưởng: Buff Strength I + Regeneration I (vĩnh viễn)."
+			]
+			x: 2.5d
+			y: 0.0d
+			dependencies: ["3200000000000001"]
+			tasks: [{
+				id: "4200000000000002"
+				type: "kill"
+				entity: "minecraft:ender_dragon"
+				value: 1L
+			}]
+			rewards: [
+				{
+					id: "5200000000000004"
+					type: "command"
+					title: "Buff Strength I (vĩnh viễn)"
+					command: "/tag @p add buff_strength_0"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000005"
+					type: "command"
+					title: "Buff Regeneration I (vĩnh viễn)"
+					command: "/tag @p add buff_regeneration_0"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000006"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "3200000000000003"
+			title: "Cấp 3: Netherite Monstrosity"
+			description: [
+				"Đánh bại Quái vật Netherite của Cataclysm."
+				"Phần thưởng: Buff Fire Resistance + Resistance II + Strength II (vĩnh viễn)."
+			]
+			x: 5.0d
+			y: 0.0d
+			dependencies: ["3200000000000002"]
+			tasks: [{
+				id: "4200000000000003"
+				type: "kill"
+				entity: "cataclysm:netherite_monstrosity"
+				value: 1L
+			}]
+			rewards: [
+				{
+					id: "5200000000000007"
+					type: "command"
+					title: "Buff Fire Resistance (vĩnh viễn)"
+					command: "/tag @p add buff_fire_resistance_0"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000008"
+					type: "command"
+					title: "Buff Resistance II (vĩnh viễn)"
+					command: "/tag @p add buff_resistance_1"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000009"
+					type: "command"
+					title: "Buff Strength II (vĩnh viễn)"
+					command: "/tag @p add buff_strength_1"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000010"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+		{
+			id: "3200000000000004"
+			title: "Cấp 4: Chúa Tể Ignis"
+			description: [
+				"Đánh bại một trong những boss mạnh nhất Cataclysm: Ignis."
+				"Phần thưởng: Buff Strength III + Resistance III + Regeneration II (vĩnh viễn)!"
+			]
+			x: 7.5d
+			y: 0.0d
+			size: 1.5d
+			dependencies: ["3200000000000003"]
+			tasks: [{
+				id: "4200000000000004"
+				type: "kill"
+				entity: "cataclysm:ignis"
+				value: 1L
+			}]
+			rewards: [
+				{
+					id: "5200000000000011"
+					type: "command"
+					title: "Buff Strength III (vĩnh viễn)"
+					command: "/tag @p add buff_strength_2"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000012"
+					type: "command"
+					title: "Buff Resistance III (vĩnh viễn)"
+					command: "/tag @p add buff_resistance_2"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000013"
+					type: "command"
+					title: "Buff Regeneration II (vĩnh viễn)"
+					command: "/tag @p add buff_regeneration_1"
+					elevate_perms: true
+				}
+				{
+					id: "5200000000000014"
+					type: "xp"
+					xp: 3500
+				}
+			]
+		}
+	]
+}

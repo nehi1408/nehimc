@@ -1,0 +1,23 @@
+# Prism Launcher / Minecraft local data
+minecraft/saves/
+minecraft/logs/
+minecraft/crash-reports/
+minecraft/screenshots/
+minecraft/resourcepacks/
+minecraft/shaderpacks/
+minecraft/backups/
+minecraft/.mixin.out/
+minecraft/local/
+minecraft/defaultconfigs/
+minecraft/options.txt
+minecraft/usercache.json
+minecraft/usernamecache.json
+minecraft/servers.dat
+minecraft/xaero/
+minecraft/XaeroWaypoints/
+
+# Khong day file .jar nang len GitHub khi dung Packwiz
+minecraft/mods/*.jar
+
+# Prism Launcher local config
+instance.cfg

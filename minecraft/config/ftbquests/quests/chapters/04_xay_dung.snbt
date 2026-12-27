@@ -1,0 +1,82 @@
+{
+	id: "2000000000000004"
+	group: "1000000000000001"
+	order_index: 3
+	filename: "04_xay_dung"
+	title: "4. Xây Dựng Đẹp"
+	icon: "connectedglass:clear_glass"
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3300000000000001"
+			title: "Kính Không Viền"
+			description: [
+				"Chế tạo Clear Glass từ Connected Glass để kính nối liền mượt mà."
+			]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{
+				id: "4300000000000001"
+				type: "item"
+				item: "connectedglass:clear_glass"
+				count: 16L
+			}]
+			rewards: [
+				{
+					id: "5300000000000001"
+					type: "item"
+					item: "connectedglass:clear_glass"
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3300000000000002"
+			title: "Khung Trang Trí Đa Năng"
+			description: [
+				"Dùng FramedBlocks để tạo góc xéo, cầu thang và tường với bất kỳ texture nào."
+			]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["3300000000000001"]
+			tasks: [{
+				id: "4300000000000002"
+				type: "item"
+				item: "framedblocks:framed_cube"
+				count: 16L
+			}]
+			rewards: [
+				{
+					id: "5300000000000002"
+					type: "item"
+					item: "framedblocks:framed_hammer"
+				}
+			]
+		}
+		{
+			id: "3300000000000003"
+			title: "Cầu & Mái Nhà Macaw"
+			description: [
+				"Xây dựng cây cầu đầu tiên của nhóm."
+			]
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["3300000000000002"]
+			tasks: [{
+				id: "4300000000000003"
+				type: "item"
+				item: "mcwbridges:oak_log_bridge_middle"
+				count: 8L
+			}]
+			rewards: [
+				{
+					id: "5300000000000003"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 16
+				}
+			]
+		}
+	]
+}
